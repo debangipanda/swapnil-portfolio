@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Swapnil Roy — Resume</title>
+<style>
+    @page { margin: 14mm 14mm; }
+    *{ margin:0; padding:0; box-sizing:border-box; }
+    body{
+        font-family: 'Helvetica Neue', Arial, sans-serif;
+        color:#1c2b2b;
+        font-size:10.2px;
+        line-height:1.45;
+    }
+    .name{ font-size:26px; font-weight:700; letter-spacing:-0.5px; color:#0b3b36; }
+    .role{ font-size:11.5px; font-weight:600; color:#0d9488; margin-top:2px; letter-spacing:0.5px; }
+    .contact{ font-size:10px; color:#456; margin-top:6px; }
+    .contact span{ margin-right:14px; }
+    hr{ border:none; border-top:2px solid #14b8a6; margin:10px 0 12px; }
+    h2{
+        font-size:11px; text-transform:uppercase; letter-spacing:1.5px;
+        color:#0d9488; margin:14px 0 6px; font-weight:700;
+    }
+    .summary{ color:#334; }
+    .job{ margin-bottom:10px; }
+    .job-head{ display:flex; justify-content:space-between; align-items:baseline; }
+    .job-title{ font-weight:700; font-size:11px; color:#0b3b36; }
+    .job-meta{ font-size:9.6px; color:#667; font-style:italic; }
+    ul{ margin:4px 0 0 16px; }
+    li{ margin:2.5px 0; color:#2b3a3a; }
+    .edu{ display:flex; justify-content:space-between; align-items:baseline; margin-bottom:3px; }
+    .edu .left strong{ color:#0b3b36; }
+    .edu .right{ font-size:9.6px; color:#667; }
+    .skill-row{ margin-bottom:4px; }
+    .skill-row b{ color:#0d9488; }
+    .two-col{ display:flex; justify-content:space-between; gap:20px; }
+    .two-col .col{ flex:1; }
+</style>
+</head>
+<body>
+
+    <div class="name">SWAPNIL ROY</div>
+    <div class="role">SENIOR DATA SCIENTIST &nbsp;·&nbsp; AI ENGINEER</div>
+    <div class="contact">
+        <span>&#9993; royswapnil1999@gmail.com</span>
+        <span>&#9742; +91-9178171115</span>
+        <span>&#128279; linkedin.com/in/swapnilroy/</span>
+    </div>
+
+    <hr>
+
+    <h2>Profile Summary</h2>
+    <p class="summary">Combining technical expertise with business acumen, I solve business challenges through data to deliver innovative, cross-industry solutions that align with strategic goals and drive impactful decisions. I architect and deploy production-grade AI pipelines combining time-series forecasting, LLM-driven intelligence, agentic workflows and document intelligence across AWS, Azure and OCI.</p>
+
+    <h2>Work Experience</h2>
+
+    <div class="job">
+        <div class="job-head">
+            <span class="job-title">Senior Data Scientist — ByteIQ Analytics</span>
+            <span class="job-meta">Feb 2025 – Present</span>
+        </div>
+        <ul>
+            <li>Architected and deployed production-grade AI pipelines combining time-series forecasting and LLM-driven intelligence for large-scale industrial decision systems, ensuring reliability and scalability in real-world environments.</li>
+            <li>Designed and implemented a document intelligence pipeline (OCR + LLM based extraction) to process sensitive semi-structured documents, enabling automated key–value extraction and structured database integration.</li>
+            <li>Fine-tuned a Small Language Model (SLM) to enhance recognition of handwritten medical prescriptions, significantly improving downstream extraction precision.</li>
+            <li>Engineered agentic AI systems using LangGraph, enabling dynamic tool selection, API orchestration and task-specific reasoning workflows within a unified architecture.</li>
+            <li>Built and integrated an end-to-end AI voice pipeline with Microsoft Dynamics 365, enabling automated case registration workflows by connecting real-time speech processing, LLM-based intent extraction and structured CRM data ingestion.</li>
+            <li>Implemented observability and evaluation pipelines using Langfuse, including monitoring for latency, hallucination rates and decision quality across production AI systems.</li>
+            <li>Architected and deployed production-grade AI pipelines on AWS, leveraging S3 for document storage, Lambda for event-driven orchestration, and Dockerized microservices on ECS, integrated with Amazon ECR and AWS Bedrock for scalable LLM inference.</li>
+        </ul>
+    </div>
+
+    <div class="job">
+        <div class="job-head">
+            <span class="job-title">Decision Analytics Associate — ZS Associates</span>
+            <span class="job-meta">Jan 2022 – Aug 2023</span>
+        </div>
+        <ul>
+            <li>Led cross-functional collaboration to gather and clarify business requirements, converting them into actionable technical strategies aligned with operational objectives.</li>
+            <li>Developed key performance indicators (KPIs) and designed real-time dashboards, enabling data-driven insights for strategic decision-making.</li>
+            <li>Conducted client consultations to clarify business objectives and gather requirements, ensuring strategic alignment and successful project outcomes.</li>
+            <li>Built automated data pipelines and reporting systems to streamline operational workflows, reducing manual processing time and improving reliability of business-critical metrics.</li>
+        </ul>
+    </div>
+
+    <h2>Academic Project</h2>
+    <div class="job">
+        <div class="job-head">
+            <span class="job-title">Lung Cancer Detection Using Epigenetics Data</span>
+        </div>
+        <ul>
+            <li>Developed an XGBoost model with 91% accuracy for lung cancer prediction by selecting key DNA methylation features, reducing dimensionality from 27,000 to 1,400, and enabling targeted research on significant bio-markers.</li>
+        </ul>
+    </div>
+
+    <h2>Education</h2>
+    <div class="edu">
+        <div class="left"><strong>MS, Business Analytics</strong> — Trinity College Dublin, Ireland</div>
+        <div class="right">2:1</div>
+    </div>
+    <div class="edu">
+        <div class="left"><strong>B.Tech., Information Technology</strong> — Manipal University Jaipur, India</div>
+        <div class="right">GPA: 9.07</div>
+    </div>
+
+    <h2>Skills</h2>
+    <div class="skill-row"><b>Programming &amp; AI Development:</b> Python (PyTorch, Hugging Face Transformers, Pandas), SQL, FastAPI, REST APIs</div>
+    <div class="skill-row"><b>Machine Learning:</b> Regression, Decision Trees, Random Forest, XGBoost, SVM, Clustering, ARIMA</div>
+    <div class="skill-row"><b>LLM Engineering &amp; Generative AI:</b> LLM Fine-Tuning (LoRA, PEFT, Instruction Tuning), Retrieval-Augmented Generation (RAG), Prompt Engineering, LangChain, LangGraph, Vector Databases (FAISS, Pinecone, Chroma), Agentic AI Systems</div>
+    <div class="skill-row"><b>Cloud Platforms:</b> Oracle Cloud Infrastructure (OCI), Amazon Web Services (AWS), Microsoft Azure</div>
+    <div class="skill-row"><b>Soft Skills:</b> Problem Solving, Communication, Client Engagement, Mentoring, Time Management, Teamwork, Leadership</div>
+
+</body>
+</html>
